@@ -12,6 +12,7 @@ Each release (`maps-<data version>`) holds:
 | `uk-place-index.pindex` | place-name index |
 | `uk-coach-poi.ukmaps` | coach parking, services and rest areas as recorded in OpenStreetMap |
 | `uk-turn-lanes.ukmaps` | lane arrows (OSM `turn:lanes`) by way id, for lane guidance |
+| `uk-point-restrictions.ukmaps` | barriers and limits mapped on road points (OSM `barrier`, `maxheight` etc. on nodes) by way id and node position |
 | `NOTICE.txt`, `SHA256SUMS` | attribution and checksums |
 
 ## Licence and attribution
